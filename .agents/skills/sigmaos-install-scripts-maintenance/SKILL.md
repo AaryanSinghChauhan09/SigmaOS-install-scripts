@@ -1,6 +1,6 @@
 ---
 name: sigmaos-install-scripts-maintenance
-description: Maintain SigmaOS-install-scripts (system): SigmaOS install scripts management and execution.
+description: "Maintain SigmaOS-install-scripts (system): SigmaOS install scripts management and execution."
 ---
 
 # SigmaOS-install-scripts Maintenance & Parity Skill
