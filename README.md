@@ -1,6 +1,6 @@
 # SigmaOS-install-scripts
 
-GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS install scripts management and execution.
 
 - **Category:** Messaging
 - **Engine:** messaging
