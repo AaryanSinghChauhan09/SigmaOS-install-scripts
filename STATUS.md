@@ -63,3 +63,13 @@ Architectural and reliability patterns inspired by mature open-source components
 1. Standardize `--json` + human CLI output, deterministic exit codes, and streaming zero-alloc I/O (ripgrep/git-cliff pattern).
 2. Add comprehensive CLI integration tests covering invalid flags, stdin/stdout pipes, and non-zero failure paths.
 3. Publish shell completions, manpages, and clean `wiki/` documentation.
+
+## Debian-Edition Readiness
+
+SigmaOS ships two base tracks (Arch pacman / Debian trixie apt). This component's Debian-track obligations:
+
+- [ ] Classify scope: if this owns Arch-track install automation only, document
+      it as Arch-track and point Debian installs at `SigmaOS-ISO` d-i preseed
+      + `sigmaos-live-installer` instead.
+- [ ] Any shared install logic must branch on package authority
+      (pacman/libalpm vs apt/dpkg) rather than assume one backend.
