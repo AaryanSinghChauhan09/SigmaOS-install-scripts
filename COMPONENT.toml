@@ -7,7 +7,7 @@ description = "SigmaOS install scripts management and execution."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-install-scripts"]
 depends_on = []
 
 [maturity]
