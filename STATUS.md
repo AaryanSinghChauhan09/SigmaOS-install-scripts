@@ -73,3 +73,16 @@ SigmaOS ships two base tracks (Arch pacman / Debian trixie apt). This component'
       + `sigmaos-live-installer` instead.
 - [ ] Any shared install logic must branch on package authority
       (pacman/libalpm vs apt/dpkg) rather than assume one backend.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** Hardware and runtime integration
+- **Test evidence:** Compiles and passes AAA unit tests
+- Declared next milestone: Hardware and runtime integration
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
