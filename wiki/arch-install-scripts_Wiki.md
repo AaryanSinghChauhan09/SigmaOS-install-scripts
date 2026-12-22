@@ -4,7 +4,7 @@ SigmaOS install scripts management and execution
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-install-scripts`
 - **Maturity:** Implemented
 - **Language:** rust
 
