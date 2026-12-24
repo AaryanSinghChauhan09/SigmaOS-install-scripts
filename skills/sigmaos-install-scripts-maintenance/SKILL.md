@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-install-scripts` code, tests, manifes
 |-------|-------|
 | **Name** | `SigmaOS-install-scripts` |
 | **Kebab** | `install-scripts` |
-| **Description** | SigmaOS install scripts management and execution. |
+| **Description** | Install scripts management and execution. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

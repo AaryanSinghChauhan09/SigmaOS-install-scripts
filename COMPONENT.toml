@@ -3,7 +3,7 @@ name = "SigmaOS-install-scripts"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS install scripts management and execution."
+description = "Install scripts management and execution."
 license = "GPL-3.0-or-later"
 upstream = []
 

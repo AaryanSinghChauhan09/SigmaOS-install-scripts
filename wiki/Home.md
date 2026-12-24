@@ -4,7 +4,7 @@ SigmaOS install scripts management and execution
 
 ## Overview
 
-`SigmaOS-install-scripts` — SigmaOS install scripts management and execution. It follows the fleet-wide
+`SigmaOS-install-scripts` — Install scripts management and execution. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

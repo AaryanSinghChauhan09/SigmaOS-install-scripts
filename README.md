@@ -1,6 +1,6 @@
 # SigmaOS-install-scripts
 
-- **Description:** SigmaOS install scripts management and execution.
+- **Description:** Install scripts management and execution.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~353 non-empty LOC
 - **Tests:** `tests/` present
